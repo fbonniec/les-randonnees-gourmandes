@@ -1,0 +1,563 @@
+.bannerRestaurantsSection {
+  padding: 20px 50px;
+  margin-bottom: 50px;
+  @media screen and (max-width: 1024px) {
+    padding: 20px 30px;
+  }
+  @media screen and (max-width: 768px) {
+    padding: 80px 20px 20px;
+  }
+  @media screen and (max-width: 480px) {
+    padding: 50px 10px 10px;
+  }
+  .banner {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+    justify-content: center;
+    @media screen and (max-width: 768px) {
+      height: 300px;
+    }
+    @media screen and (max-width: 480px) {
+      height: 260px;
+    }
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.6); // opacité à ajuster
+      z-index: 1;
+    }
+
+    .bgImg {
+      height: max-content;
+      width: 100%;
+      object-fit: contain;
+    }
+    .ratingImg {
+      position: absolute;
+      bottom: 50px;
+      right: 50px;
+      z-index: 99;
+      @media screen and (max-width: 1024px) {
+        bottom: 40px;
+        right: 40px;
+        width: 80px;
+        height: 80px;
+      }
+      @media screen and (max-width: 768px) {
+        bottom: 30px;
+        right: 30px;
+        width: 60px;
+        height: 60px;
+      }
+      @media screen and (max-width: 480px) {
+        bottom: 10px;
+        right: 10px;
+        width: 50px;
+        height: 50px;
+      }
+    }
+    .textWrapper {
+      position: absolute;
+      bottom: 40px;
+      color: white;
+      left: 40px;
+      z-index: 99;
+      max-width: 60%;
+      @media screen and (max-width: 768px) {
+        max-width: 100%;
+        left: 20px;
+        bottom: 20px;
+
+        right: 20px;
+      }
+      @media screen and (max-width: 480px) {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+      }
+      h1 {
+        font-size: 45px;
+        font-weight: 600;
+        letter-spacing: 2.5px;
+        margin-bottom: 20px;
+        @media screen and (max-width: 768px) {
+          font-size: 38px;
+          margin-bottom: 10px;
+        }
+        @media screen and (max-width: 480px) {
+          font-size: 30px;
+          margin-bottom: 5px;
+        }
+      }
+      p {
+        font-size: 18px;
+        font-weight: 300;
+        letter-spacing: 2.5px;
+        @media screen and (max-width: 768px) {
+          font-size: 16px;
+        }
+        @media screen and (max-width: 480px) {
+          font-size: 14px;
+        }
+      }
+      .population {
+        font-size: 20px;
+        font-weight: 800;
+        margin-bottom: 10px;
+        @media screen and (max-width: 768px) {
+          font-size: 18px;
+        }
+        @media screen and (max-width: 480px) {
+          font-size: 16px;
+        }
+      }
+      .bold {
+        font-weight: 600;
+      }
+      .officeLink {
+        margin-top: 10px;
+        @media screen and (max-width: 768px) {
+          padding-right: 60px;
+        }
+        &:nth-child(3) {
+          @media screen and (max-width: 480px) {
+            padding-right: 0px;
+          }
+        }
+        &:nth-child(4) {
+          @media screen and (max-width: 480px) {
+            padding-right: 40px;
+          }
+        }
+
+        a {
+          color: white;
+        }
+      }
+    }
+  }
+}
+.recipesSection {
+  padding: 50px;
+  background-color: #f4f4f4;
+  @media screen and (max-width: 1024px) {
+    padding: 40px;
+  }
+  @media screen and (max-width: 768px) {
+    padding: 30px;
+  }
+  @media screen and (max-width: 480px) {
+    padding: 20px;
+  }
+  h2 {
+    text-align: left;
+    font-size: 35px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-top: 20px;
+    margin-bottom: 60px;
+    @media screen and (max-width: 1024px) {
+      font-size: 32px;
+    }
+    @media screen and (max-width: 768px) {
+      font-size: 29px;
+      margin-bottom: 50px;
+    }
+    @media screen and (max-width: 480px) {
+      font-size: 25px;
+      margin-bottom: 40px;
+    }
+  }
+  .recipesWrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 50px;
+    @media screen and (max-width: 768px) {
+      flex-direction: column;
+    }
+    img {
+      width: 40%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.05);
+
+      @media screen and (max-width: 768px) {
+        width: 100%;
+        height: 300px;
+      }
+      @media screen and (max-width: 480px) {
+        height: 250px;
+      }
+    }
+    article {
+      .chefPicture {
+        margin-left: 15px;
+        margin-bottom: 15px;
+
+        display: block;
+        float: inline-end;
+        width: 150px;
+        height: 200px;
+        @media screen and (max-width: 768px) {
+          width: 110px;
+          height: 150px;
+        }
+        @media screen and (max-width: 480px) {
+          width: 100px;
+          height: 135px;
+          margin-left: 10px;
+          margin-bottom: 10px;
+        }
+      }
+      h3 {
+        font-size: 25px;
+        letter-spacing: 2px;
+        margin-bottom: 30px;
+        @media screen and (max-width: 1024px) {
+          font-size: 23px;
+        }
+        @media screen and (max-width: 768px) {
+          font-size: 21px;
+          margin-bottom: 25px;
+        }
+        @media screen and (max-width: 480px) {
+          font-size: 19px;
+          margin-bottom: 20px;
+        }
+      }
+      .recipes {
+        font-size: 18px;
+        font-weight: 300;
+        line-height: 1.4;
+        letter-spacing: 1px;
+        margin-bottom: 30px;
+
+        @media screen and (max-width: 768px) {
+          font-size: 16px;
+        }
+        @media screen and (max-width: 480px) {
+          font-size: 15px;
+        }
+      }
+      .ingredientsWrapper {
+        background-color: #d1d1d1;
+        padding: 30px;
+        border-radius: 15px;
+        clear: both;
+        @media screen and (max-width: 768px) {
+          padding: 20px;
+        }
+        h4 {
+          margin-bottom: 20px;
+          font-size: 20px;
+          font-weight: 600;
+          letter-spacing: 1px;
+          @media screen and (max-width: 768px) {
+            font-size: 19px;
+          }
+          @media screen and (max-width: 480px) {
+            font-size: 18px;
+          }
+        }
+        ul {
+          display: flex;
+          flex-direction: row;
+          flex-wrap: wrap;
+          column-gap: 4%;
+          row-gap: 10px;
+          @media screen and (max-width: 480px) {
+            flex-direction: column;
+          }
+          li {
+            width: 48%;
+            display: flex;
+            justify-content: flex-start;
+            gap: 10px;
+            align-items: center;
+            @media screen and (max-width: 480px) {
+              width: 100%;
+            }
+            .iconWrapper {
+              background-color: white;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              width: 35px;
+              border-radius: 50%;
+              height: 35px;
+              aspect-ratio: 1;
+            }
+            p {
+              font-size: 18px;
+              font-weight: 300;
+              @media screen and (max-width: 768px) {
+                font-size: 16px;
+              }
+              @media screen and (max-width: 480px) {
+                font-size: 14px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.suggestionSection {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  @media screen and (max-width: 1024px) {
+    padding: 40px;
+  }
+  @media screen and (max-width: 768px) {
+    padding: 30px;
+  }
+  @media screen and (max-width: 480px) {
+    padding: 20px;
+  }
+  h2 {
+    text-align: left;
+    font-size: 35px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-top: 20px;
+    margin-bottom: 60px;
+    @media screen and (max-width: 1024px) {
+      font-size: 32px;
+    }
+    @media screen and (max-width: 768px) {
+      font-size: 29px;
+      margin-bottom: 50px;
+    }
+    @media screen and (max-width: 480px) {
+      font-size: 25px;
+      margin-bottom: 40px;
+    }
+  }
+  .suggestionWrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 50px;
+    justify-content: flex-start;
+    @media screen and (max-width: 768px) {
+      flex-direction: column;
+    }
+  }
+  .suggestionContentWrapper {
+    .suggestionCard {
+      margin-bottom: 20px;
+      padding: 15px 20px;
+      background-color: #f4f4f4;
+      border-radius: 7px;
+      border: 1px #dfdfdf solid;
+      h3 {
+        font-weight: 600;
+        font-size: 18px;
+
+        @media screen and (max-width: 768px) {
+          font-size: 17px;
+        }
+        @media screen and (max-width: 480px) {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+}
+.practicialInfoWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+}
+.practical-info {
+  background-color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  padding: 30px;
+  @media screen and (max-width: 480px) {
+    padding: 20px;
+  }
+
+  .title {
+    color: #111;
+    margin: 0 0 30px;
+    font-size: 25px;
+    @media screen and (max-width: 480px) {
+      font-size: 22px;
+    }
+  }
+
+  .info-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      margin-bottom: 1.5rem;
+
+      .icon {
+        color: #4b5563;
+        width: 1.5rem;
+        height: 1.5rem;
+        margin-top: 0.25rem;
+        flex-shrink: 0;
+      }
+
+      p {
+        color: #1f2937;
+        font-size: 18px;
+        margin: 0;
+        @media screen and (max-width: 768px) {
+          font-size: 16px;
+        }
+        @media screen and (max-width: 480px) {
+          font-size: 14px;
+        }
+        strong {
+          font-weight: 600;
+        }
+      }
+    }
+  }
+}
+
+.paiementAccepted {
+  margin-bottom: 40px;
+  padding: 30px;
+  @media screen and (max-width: 768px) {
+    margin-bottom: 30px;
+    padding: 15px;
+  }
+  @media screen and (max-width: 480px) {
+    margin-bottom: 20px;
+    padding: 10px 0px 0;
+  }
+  h3 {
+    text-align: center;
+    margin-bottom: 35px;
+  }
+
+  .paiementAcceptedWrapper {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    img {
+      object-fit: contain;
+    }
+  }
+}
+
+.phototequeSection {
+  padding: 0 50px;
+  @media screen and (max-width: 1024px) {
+    padding: 0 30px;
+  }
+  @media screen and (max-width: 768px) {
+    padding: 0 20px;
+  }
+  @media screen and (max-width: 480px) {
+    padding: 0;
+  }
+  h2 {
+    text-align: center;
+    font-size: 35px;
+    letter-spacing: 3px;
+    font-weight: 5z00;
+    margin-top: 20px;
+    margin-bottom: 80px;
+    @media screen and (max-width: 1024px) {
+      font-size: 32px;
+    }
+    @media screen and (max-width: 768px) {
+      font-size: 29px;
+      margin-bottom: 50px;
+    }
+    @media screen and (max-width: 480px) {
+      font-size: 25px;
+      margin-bottom: 40px;
+    }
+  }
+  .phototequeWrapper {
+    max-width: 800px;
+    width: 60%;
+    margin: auto;
+    @media screen and (max-width: 1024px) {
+      width: 80%;
+    }
+    @media screen and (max-width: 768px) {
+      width: 100%;
+    }
+  }
+  .swipperRestaurent {
+    margin-bottom: 20px;
+    height: 400px;
+    @media screen and (max-width: 480px) {
+      height: 250px;
+    }
+    .swiper-slide {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+        @media screen and (max-width: 480px) {
+          border-radius: 0px;
+        }
+      }
+    }
+  }
+  .thumbsSwiper {
+    height: 150px;
+    margin-bottom: 200px;
+    @media screen and (max-width: 1024px) {
+      margin-bottom: 150px;
+    }
+    @media screen and (max-width: 768px) {
+      margin-bottom: 100px;
+    }
+    @media screen and (max-width: 480px) {
+      height: 80px;
+    }
+
+    .swiper-slide {
+      height: 100%;
+      width: 100%;
+      opacity: 0.5;
+      cursor: pointer;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border: 2px solid transparent;
+      }
+
+      &-thumb-active {
+        opacity: 1;
+      }
+    }
+  }
+}

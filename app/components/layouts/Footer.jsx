@@ -1,0 +1,28 @@
+import React from "react";
+import Image from "next/image";
+import logo from "@/public/images/logo.png";
+import iconFacebook from "@/public/images/iconFacebook.png";
+import Link from "next/link";
+
+export default function Footer() {
+  return (
+    <footer className="footer">
+      <div className="footerWrappers">
+        <h2>Randonnées Gourmandes</h2>
+        <Image src={logo} width={100} height={100} alt="" />
+        <nav>
+          <Link href="/">Accueil</Link>
+          <Link href="/">A propos</Link>
+          <Link href="/">Contact</Link>
+          <Link href="/">Trouver un restaurant</Link>
+        </nav>
+      </div>
+      <div className="mentionsLegals">
+        <p>© 2025 Les randonnées gourmandes. Tous droits reservés.</p>
+        <div className="socials">
+          <Image src={iconFacebook} width={35} height={35} alt="" />
+        </div>
+      </div>
+    </footer>
+  );
+}

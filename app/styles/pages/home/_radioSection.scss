@@ -1,0 +1,67 @@
+@use "../../utils/variables" as *;
+
+.radioSection {
+  padding: 100px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.4;
+  text-align: center;
+  background: linear-gradient(
+    to bottom,
+    #f0f0f0 0%,
+    #f4f4f4 10vh,
+    #ffffff 100%
+  );
+  @media screen and (max-width: 768px) {
+    padding: 80px 20px;
+  }
+  h2 {
+    text-align: center;
+    font-size: 40px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-bottom: 80px;
+    @media screen and (max-width: 1024px) {
+      font-size: 35px;
+    }
+    @media screen and (max-width: 768px) {
+      font-size: 30px;
+      margin-bottom: 50px;
+    }
+    @media screen and (max-width: 480px) {
+      font-size: 25px;
+      margin-bottom: 30px;
+    }
+  }
+  & .radioSectionDescription:nth-child(2) {
+    font-size: 22px;
+    font-weight: 800;
+
+    @media screen and (max-width: 768px) {
+      font-size: 20px;
+      margin-bottom: 50px;
+    }
+    @media screen and (max-width: 480px) {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+  }
+  & .radioSectionDescription:nth-child(3) {
+    font-size: 22px;
+    margin-top: 5px;
+    padding: 0px 15%;
+    font-weight: 300;
+    margin-bottom: 90px;
+    @media screen and (max-width: 768px) {
+      font-size: 20px;
+      padding: 0px 50px;
+      margin-bottom: 80px;
+    }
+    @media screen and (max-width: 480px) {
+      padding: 0px;
+      font-size: 16px;
+      margin-bottom: 60px;
+    }
+  }
+}

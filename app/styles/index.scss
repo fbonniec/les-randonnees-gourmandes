@@ -1,0 +1,16 @@
+@use "./utils/reset";
+@use "./utils/globals";
+@use "./utils/variables";
+@use "./components/button";
+@use "./layouts/header";
+@use "./layouts/mobileHeader";
+@use "./layouts/footer";
+@use "./pages/home/home";
+@use "./pages/home/cardSection";
+@use "./pages/home/ratingSection";
+@use "./pages/home/wineRoadSection";
+@use "./pages/home/radioSection";
+@use "./pages/home/caroussel";
+@use "./pages/villages/villages";
+@use "./pages/restaurants/restaurants";
+@use "./layouts/alertComponent";

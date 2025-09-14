@@ -1,0 +1,58 @@
+import React from "react";
+import Image from "next/image";
+import simpleLogo from "@/public/images/simpleLogo.png";
+import gourmandLogo from "@/public/images/gourmandLogo.png";
+import gourmetLogo from "@/public/images/gourmetLogo.png";
+
+import mainLogo from "@/public/images/logo.png";
+
+export default function RatingSection() {
+  return (
+    <section className="ratingSection">
+      <h2>
+        <span> Savourez le meilleur du Var avec nos </span>{" "}
+        <div className="moovingWrapper">
+          <div className="bold">Restaurants</div>
+          <div className="bold">Traiteurs</div>
+          <div className="bold">Pizzerias</div>
+          <div className="bold">Caves a vins</div>
+        </div>
+      </h2>
+      <div className="flex-row">
+        <article className="ratingContent">
+          <div className="ratingWrapper">
+            <div className="ratingBgImg">
+              <Image src={simpleLogo} height={60} width={60} alt="" />
+            </div>
+            <p className="ratingTitle">Simple et bon</p>
+          </div>
+          <div className="ratingWrapper">
+            <div className="ratingBgImg">
+              <Image src={gourmandLogo} height={60} width={60} alt="" />
+            </div>
+            <p className="ratingTitle">Table Gourmande</p>
+          </div>
+          <div className="ratingWrapper">
+            <div className="ratingBgImg">
+              <Image src={gourmetLogo} height={60} width={60} alt="" />
+            </div>
+            <p className="ratingTitle">Fin Gourmet</p>
+          </div>
+        </article>
+        <article className="ratingDescription">
+          <p>Laissez vos sens s’éveiller au gré des saveurs :</p>
+          <p>
+            Chaque établissement présenté ici répond avec fierté à notre charte{" "}
+            <span className="bold">« Qualité, Accueil, Talent »</span>.
+          </p>
+          <p>
+            Menus, Tarifs et Suggestions sont donnés à titre indicatif car la
+            créativité des chefs évolue au fil des saisons. En cadeau, certains
+            vous partagent même une de leurs Recettes emblématiques.
+          </p>
+          <Image src={mainLogo} height={200} width={200} alt="" />
+        </article>
+      </div>
+    </section>
+  );
+}

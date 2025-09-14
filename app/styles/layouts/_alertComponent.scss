@@ -1,0 +1,53 @@
+.alertWrapper {
+  position: fixed;
+  background-color: #2b80ff9f;
+  padding: 10px 20px;
+  border: 2px #2b7fff33 solid;
+  top: 0px;
+  color: #10499f;
+  z-index: 9999;
+  font-size: 22px;
+  right: 0;
+  left: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  @media screen and (max-width: 768px) {
+    font-size: 18px;
+  }
+  @media screen and (max-width: 480px) {
+    font-size: 16px;
+  }
+  .content {
+    display: flex;
+    flex-direction: row;
+    p {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+
+  .infoWrapper {
+    border: 2px #10499f solid;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: 800;
+    color: #10499f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 30px;
+  }
+  &.hidden {
+    display: none;
+  }
+  .closeBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  }
+}
