@@ -22,11 +22,31 @@ export default function MobileHeader() {
       <header className={`mobileHeader ${isOpen ? "isOpen" : null}`}>
         <Image width={60} height={60} alt="toto" src={logo} />
         <nav>
-          <Link className="btnCallToAction" href="/#cardSection">
+          <Link
+            onClick={() => {
+              setIsOpen(!isOpen);
+            }}
+            className="btnCallToAction"
+            href="/#cardSection"
+          >
             Trouver un restaurant
           </Link>
-          <Link href="/">Accueil</Link>
-          <Link href="/about">A propos</Link>
+          <Link
+            onClick={() => {
+              setIsOpen(!isOpen);
+            }}
+            href="/"
+          >
+            Accueil
+          </Link>
+          <Link
+            onClick={() => {
+              setIsOpen(!isOpen);
+            }}
+            href="/about"
+          >
+            A propos
+          </Link>
           {/* <Link href="/contact">Contact</Link> */}
         </nav>
         <div className="closeBtnWrapper">
