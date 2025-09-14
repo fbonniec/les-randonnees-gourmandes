@@ -27,7 +27,7 @@ export default function MobileHeader() {
           </Link>
           <Link href="/">Accueil</Link>
           <Link href="/about">A propos</Link>
-          <Link href="/contact">Contact</Link>
+          {/* <Link href="/contact">Contact</Link> */}
         </nav>
         <div className="closeBtnWrapper">
           <div

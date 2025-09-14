@@ -12,9 +12,8 @@ export default function Footer() {
         <Image src={logo} width={100} height={100} alt="" />
         <nav>
           <Link href="/">Accueil</Link>
-          <Link href="/">A propos</Link>
-          <Link href="/">Contact</Link>
-          <Link href="/">Trouver un restaurant</Link>
+          <Link href="/about">A propos</Link>
+          <Link href="/#cardSection">Trouver un restaurant</Link>
         </nav>
       </div>
       <div className="mentionsLegals">

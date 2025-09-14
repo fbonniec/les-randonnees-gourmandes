@@ -12,7 +12,6 @@ export default function Header() {
         <nav>
           <Link href="/">Accueil</Link>
           <Link href="/about">A propos</Link>
-          <Link href="/contact">Contact</Link>
           <Link className="btnCallToAction" href="/#cardSection">
             Trouver un restaurant
           </Link>
