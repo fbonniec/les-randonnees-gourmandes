@@ -5,7 +5,7 @@ import Image from "next/image";
 import radioVerdonLogo from "@/public/images/radioLogo/logo-radio-verdon.png/";
 import radioSainteBaumeLogo from "@/public/images/radioLogo/logo-rsb.png/";
 import radioCBLogo from "@/public/images/radioLogo/logo-rcb.png/";
-import radioMistralLogo from "@/public/images/radioLogo/logo-radio-mistral.png";
+import radioMetropoleLogo from "@/public/images/radioLogo/logo-radio-metropole.png";
 
 // Import Swiper styles
 import "swiper/css";
@@ -55,7 +55,7 @@ export default function Caroussel() {
           {/* <p>Mardis et Vendredis : 11h15</p> */}
         </SwiperSlide>
         <SwiperSlide>
-          <Image src={radioMistralLogo} height={100} width={"auto"} alt="" />
+          <Image src={radioMetropoleLogo} height={100} width={"auto"} alt="" />
           {/* <p>
             Mardis et dimanches :<br /> Entre 11h30 et 11h45
           </p> */}
