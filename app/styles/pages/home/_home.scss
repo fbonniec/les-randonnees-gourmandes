@@ -27,13 +27,13 @@
     }
     p {
       margin-top: 10px;
-      font-size: 26px;
-      font-weight: 300;
+      font-size: 30px;
+      font-weight: 400;
       @media screen and (max-width: 1024px) {
-        font-size: 22px;
+        font-size: 25px;
       }
       @media screen and (max-width: 768px) {
-        font-size: 18px;
+        font-size: 22px;
       }
     }
   }
@@ -75,6 +75,7 @@
       }
       & p:nth-child(1) {
         font-weight: 300;
+        color: rgb(16, 132, 16);
       }
       & p:nth-child(2) {
         font-weight: 500;

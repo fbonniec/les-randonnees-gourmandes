@@ -13,6 +13,7 @@ export default function RatingSection() {
         <span> Savourez le meilleur du Var avec nos </span>{" "}
         <div className="moovingWrapper">
           <div className="bold">Restaurants</div>
+          <div className="bold">Adresses gourmandes</div>
           <div className="bold">Traiteurs</div>
           <div className="bold">Pizzerias</div>
           <div className="bold">Caves a vins</div>

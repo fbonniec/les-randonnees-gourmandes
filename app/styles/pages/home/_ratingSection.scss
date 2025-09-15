@@ -35,20 +35,33 @@
       font-size: 30px;
       padding: 0 20px;
     }
+    @media screen and (max-width: 480px) {
+      font-size: 25px;
+    }
+    @media screen and (max-width: 380px) {
+      font-size: 23px;
+    }
     .bold {
       font-weight: 800;
+      text-wrap: nowrap;
     }
     .moovingWrapper {
       position: relative;
       height: 56px;
-      width: 286px;
+      width: 450px;
       overflow: hidden;
+      @media screen and (max-width: 480px) {
+        width: 340px;
+      }
+      @media screen and (max-width: 380px) {
+        width: 315px;
+      }
       & div {
         width: 100%;
         text-align: center;
         position: absolute;
         animation-name: slide1;
-        animation-duration: 8s;
+        animation-duration: 10s;
         animation-iteration-count: infinite;
         top: 100%;
       }
@@ -63,6 +76,9 @@
       }
       & div:nth-child(4) {
         animation-delay: 6s;
+      }
+      & div:nth-child(5) {
+        animation-delay: 8s;
       }
     }
   }
