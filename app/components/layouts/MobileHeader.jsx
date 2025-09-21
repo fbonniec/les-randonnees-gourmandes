@@ -47,6 +47,22 @@ export default function MobileHeader() {
           >
             A propos
           </Link>
+          <Link
+            onClick={() => {
+              setIsOpen(!isOpen);
+            }}
+            href="/hebergement"
+          >
+            Les Hébergements
+          </Link>
+          <Link
+            onClick={() => {
+              setIsOpen(!isOpen);
+            }}
+            href="/cote-loisirs"
+          >
+            Côté Loisirs
+          </Link>
           {/* <Link href="/contact">Contact</Link> */}
         </nav>
         <div className="closeBtnWrapper">

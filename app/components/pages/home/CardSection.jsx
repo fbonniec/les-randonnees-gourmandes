@@ -1,4 +1,6 @@
-import CarteVar from "./Card";
+import Image from "next/image";
+// import CarteVar from "./Card";
+import imageCard from "@/public/images/carte_du_var.jpeg";
 
 export default function CardSection() {
   return (
@@ -26,7 +28,8 @@ export default function CardSection() {
           accueilleront avec chaleur et générosité
         </p>
       </article>
-      <CarteVar />
+      <Image src={imageCard} width={900} height={800} alt="t" />
+      {/* <CarteVar /> */}
     </section>
   );
 }

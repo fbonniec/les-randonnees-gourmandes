@@ -12,9 +12,14 @@ export default function VisitingSection() {
           imgUrl="/images/chappel-saint-pierre.jpg"
         />
         <VisitingCard
-          title="L ’église St Jean-Lavoir"
+          title="Lavoir"
           siteUrl="https://www.lacs-gorges-verdon.fr/voir-visiter/sites-et-monuments/5492-fontaine-lavoir-rue-notre-dame.html"
           imgUrl="/images/eglise-lavoir.jpg"
+        />
+        <VisitingCard
+          title="Collégiale"
+          siteUrl="https://diocese.mc/service/tourisme/actualites/les-escapades-de-jean-pierre-la-collegiale-saint-pancrace-de-aups"
+          imgUrl="/images/collegiale.jpg"
         />
       </div>
     </section>

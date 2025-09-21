@@ -15,6 +15,8 @@ export default function Header() {
           <Link className="btnCallToAction" href="/#cardSection">
             Trouver un restaurant
           </Link>
+          <Link href="/hebergement">Les Hébergements</Link>
+          <Link href="/cote-loisirs">Côté Loisirs</Link>
         </nav>
       </header>
       <MobileHeader />

@@ -48,7 +48,7 @@
     .moovingWrapper {
       position: relative;
       height: 56px;
-      width: 450px;
+      width: 502px;
       overflow: hidden;
       @media screen and (max-width: 480px) {
         width: 340px;
@@ -88,7 +88,7 @@
     justify-content: center;
     align-items: flex-start;
     margin-left: 100px;
-    gap: 80px;
+    gap: 50px;
     width: 100%;
     @media screen and (max-width: 1024px) {
       padding: 0 20px;
@@ -140,17 +140,17 @@
       padding: 50px 20px;
       min-width: auto;
     }
-    img {
-      margin-top: 20px;
-      float: right;
-      @media screen and (max-width: 1024px) {
-        float: none;
-        margin: auto;
-        display: flex;
-        margin-top: 50px;
+    .imgWrapper {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      img {
+        width: 40%;
+        height: auto;
+        object-fit: contain;
       }
     }
-
     & p:nth-child(1) {
       letter-spacing: 1.5px;
       font-size: 30px;
@@ -186,6 +186,16 @@
       font-weight: 500;
     }
   }
+}
+
+.colored-section {
+  text-align: center;
+  background-color: rgb(248, 216, 108);
+  border: 1px solid rgb(231, 191, 60);
+  letter-spacing: 1.5px;
+
+  border-radius: 15px;
+  padding: 20px;
 }
 
 @keyframes slide1 {

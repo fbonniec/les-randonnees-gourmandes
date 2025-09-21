@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import winePicture from "@/public/images/wineRoad.jpg";
+import winePicture from "@/public/images/wineRoad.jpeg";
 
 export default function WinesSection() {
   return (

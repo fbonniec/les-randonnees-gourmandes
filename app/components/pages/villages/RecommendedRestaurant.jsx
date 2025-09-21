@@ -23,13 +23,13 @@ export default function RecommendedRestaurant() {
         <Card
           title="Le Provencal"
           imgUrl="/images/le-provencal.jpg"
-          rating={3}
+          rating={1}
           siteUrl="www.hotelrestaurant-leprovencal.fr"
         />
         <Card
           title="Auberge de la tour"
           imgUrl="/images/auberge-de-la-tour.webp"
-          rating={3}
+          rating={1}
           siteUrl="www.aubergedelatour.org"
         />
         <Card

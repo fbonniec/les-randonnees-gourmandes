@@ -2,8 +2,10 @@
 
 .footer {
   padding-top: 40px;
-  border-top: 1px solid #dfdfdf;
-  background-color: #f4f4f4;
+  background-color: rgb(248, 216, 108);
+  border-top: 1px solid rgb(231, 191, 60);
+  // border-top: 1px solid #dfdfdf;
+  // background-color: #f4f4f4;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -71,8 +73,9 @@
       width: 80%;
       position: absolute;
       height: 1px;
+      background-color: rgb(231, 191, 60);
 
-      background-color: #dfdfdf;
+      // background-color: #dfdfdf;
       left: 10%;
       right: 10%;
       top: 0;

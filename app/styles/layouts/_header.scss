@@ -5,13 +5,15 @@
   align-items: center;
   gap: 50px;
   height: 80px;
-  background-color: #f4f4f4;
   width: fit-content;
   padding: 0 20px;
   border-radius: 60px;
   margin: 30px auto;
-  border: 1px #dfdfdf solid;
-  @media screen and (max-width: 768px) {
+  background-color: rgb(248, 216, 108);
+  border: 1px solid rgb(231, 191, 60);
+  // background-color: #f4f4f4;
+  // border: 1px #dfdfdf solid;
+  @media screen and (max-width: 920px) {
     display: none;
   }
 
