@@ -47,6 +47,10 @@ export default function RatingSection() {
             créativité des chefs évolue au fil des saisons. En cadeau, certains
             vous partagent même une de leurs Recettes.
           </p>
+          <div className="imgInvertWrapper">
+            <Image src={imagePlat1} height={200} width={200} alt="" />
+            <Image src={imagePlat2} height={200} width={200} alt="" />
+          </div>
         </article>
         <article className="ratingDescription">
           <p>Laissez vos sens s’éveiller au gré des saveurs :</p>

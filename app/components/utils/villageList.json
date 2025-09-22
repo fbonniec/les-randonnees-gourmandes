@@ -1,0 +1,320 @@
+[
+  {
+    "name": "Aups",
+    "code": 83007,
+    "isWine": true,
+    "isClicable": true
+  },
+  {
+    "name": "Baudinard-sur-Verdon",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Aiguines",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Sillans-la-Cascade",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Flayosc",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Draguignan",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "La Motte",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Les Arcs-sur-Argens",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Lorgues",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Taradeau",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Courants",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Barjols",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Tourves",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Besse-sur-Issole",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Carnoules",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Pignans",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Le Luc",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Gonfaron",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Le Cannet-des-Maures",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Rocbaron",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Solliès-Ville",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Solliès-Toucas",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Solliès-Pont",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Cuers",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "La Crau",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Le Pradet",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Hyères",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "La Londe-les-Maures",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Pierrefeu-du-Var",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Collobrières",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Seillons-Source-d’Argens",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Tavernes",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Varages",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Montmeyan",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Vidauban",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Flassans-sur-Issole",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Saint-Maximin-la-Sainte-Baume",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "La Celle",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Brignoles",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Belge",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Garéoult",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Méounes-lès-Montrieux",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Vinon-sur-Verdon",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Trans-en-Provence",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Les Salésiens",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Carcès",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Tourtour",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Entrecasteaux",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Les Vallées",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Callas",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Tournay",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Ginasservis",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  },
+  {
+    "name": "Rians",
+    "code": 83007,
+    "isWine": false,
+    "isClicable": false
+  }
+]

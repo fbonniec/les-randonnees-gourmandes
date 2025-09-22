@@ -1,8 +1,15 @@
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 
 export default function AlertComponent() {
   const [isClose, setIsClose] = useState(false);
+
+  useEffect(() => {
+    setTimeout(() => {
+      setIsClose(true);
+      console.log("totto");
+    }, 3000);
+  }, []);
   return (
     <div className={`alertWrapper ${isClose && "hidden"}`}>
       <div className="content">
