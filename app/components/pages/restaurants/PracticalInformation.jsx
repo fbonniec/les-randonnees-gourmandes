@@ -1,5 +1,5 @@
 import React from "react";
-import { Clock, CalendarCheck, ChefHat } from "lucide-react";
+import { Clock, CalendarCheck, ChefHat, Banknote, Baby } from "lucide-react";
 
 export default function PracticalInformation() {
   return (
@@ -24,6 +24,18 @@ export default function PracticalInformation() {
           <p>
             Le Saint Marc organise régulièrement des{" "}
             <strong>ateliers de cuisine</strong>
+          </p>
+        </li>
+        <li>
+          <Banknote className="icon" />
+          <p>
+            Des formules à partir de <strong>15 €</strong>
+          </p>
+        </li>
+        <li>
+          <Baby className="icon" />
+          <p>
+            Menu enfant <strong>12 €</strong>
           </p>
         </li>
       </ul>

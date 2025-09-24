@@ -19,11 +19,7 @@ export default function Suggestions() {
             title="Poulpe Grillé, mayonnaise
 wasabi, encre de seiche…."
           />
-          <SuggestionCard
-            title="Duo de truite du Verdon
-- Filet de poisson au feu de bois,
-risotto crémeux…."
-          />
+          <SuggestionCard title="Duo de truite du Verdon" />
           <SuggestionCard
             title="Filet de poisson au feu de bois,
 risotto crémeux…."

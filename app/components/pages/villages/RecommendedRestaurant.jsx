@@ -17,7 +17,7 @@ export default function RecommendedRestaurant() {
         <Card
           title="Au Saint Marc"
           imgUrl="/images/au-saint-marc.png"
-          rating={3}
+          rating={1}
           siteUrl="www.lesaintmarc.com"
         />
         <Card

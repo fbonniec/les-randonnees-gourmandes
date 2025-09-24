@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import aupsImg from "@/public/images/au-saint-marc.png";
-import gourmetLogo from "@/public/images/gourmetLogo.png";
+import gourmandLogo from "@/public/images/gourmandLogo.png";
 
 export default function Banner() {
   return (
@@ -18,7 +18,7 @@ export default function Banner() {
         </div>
         <Image
           className="ratingImg"
-          src={gourmetLogo}
+          src={gourmandLogo}
           height={100}
           width={100}
           alt=""

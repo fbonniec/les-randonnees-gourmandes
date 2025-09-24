@@ -38,12 +38,13 @@
     position: relative;
     @media screen and (max-width: 1024px) {
       width: 100%;
+      padding: 0px 50px 50px;
     }
     @media screen and (max-width: 768px) {
-      padding: 60px;
+      padding: 0px 40px 50px;
     }
     @media screen and (max-width: 480px) {
-      padding: 60px 20px;
+      padding: 30px 20px;
     }
     .wavy-div {
       bottom: 0;

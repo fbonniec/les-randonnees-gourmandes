@@ -26,6 +26,10 @@ export default function ListVillage() {
           </li>
         ))}
       </ul>
+      <div className="legendWrapper">
+        <Image src={grappeImage} height={25} width={25} alt="" />
+        <p>Découverte des vins locaux</p>
+      </div>
       <div className="mainImg">
         <Image src={grappeImage} height={200} width={200} alt="" />
       </div>

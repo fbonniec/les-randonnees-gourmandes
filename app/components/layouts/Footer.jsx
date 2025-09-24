@@ -14,6 +14,8 @@ export default function Footer() {
           <Link href="/">Accueil</Link>
           <Link href="/about">A propos</Link>
           <Link href="/#cardSection">Trouver un restaurant</Link>
+          <Link href="/adresses-gourmandes">Les adresses gourmandes</Link>
+          <Link href="/vins-du-terroir">Les vins du terroir</Link>
         </nav>
       </div>
       <div className="mentionsLegals">

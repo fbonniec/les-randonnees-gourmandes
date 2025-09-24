@@ -11,12 +11,12 @@ export default function Header() {
         <Image width={60} height={60} alt="toto" src={logo} />
         <nav>
           <Link href="/">Accueil</Link>
-          <Link href="/about">A propos</Link>
+          <Link href="/adresses-gourmandes">Adresses gourmandes</Link>
           <Link className="btnCallToAction" href="/#cardSection">
             Trouver un restaurant
           </Link>
-          <Link href="/hebergement">Les Hébergements</Link>
-          <Link href="/cote-loisirs">Côté Loisirs</Link>
+          <Link href="/about">A propos</Link>
+          <Link href="/hebergements">Les Hébergements</Link>
         </nav>
       </header>
       <MobileHeader />

@@ -51,6 +51,13 @@ export default function RatingSection() {
             <Image src={imagePlat1} height={200} width={200} alt="" />
             <Image src={imagePlat2} height={200} width={200} alt="" />
           </div>
+          <Image
+            className="logoImg"
+            src={mainLogo}
+            height={150}
+            width={150}
+            alt=""
+          />
         </article>
         <article className="ratingDescription">
           <p>Laissez vos sens s’éveiller au gré des saveurs :</p>
@@ -64,7 +71,6 @@ export default function RatingSection() {
             <Image src={imagePlat1} height={200} width={200} alt="" />
             <Image src={imagePlat2} height={200} width={200} alt="" />
           </div>
-          {/* <Image src={mainLogo} height={200} width={200} alt="" /> */}
         </article>
       </div>
     </section>

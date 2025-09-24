@@ -4,6 +4,10 @@
   flex-direction: column;
   align-items: center;
   line-height: 1.4;
+  @media screen and (max-width: 768px) {
+    padding: 0 20px;
+    margin: 100px auto 50px;
+  }
 
   .flex-row {
     display: flex;
@@ -103,6 +107,22 @@
       justify-content: space-around;
       @media screen and (max-width: 1024px) {
         display: flex;
+      }
+      img {
+        @media screen and (max-width: 500px) {
+          width: 140px;
+          height: auto;
+          object-fit: contain;
+        }
+      }
+    }
+    .logoImg {
+      display: none;
+      flex-direction: row;
+      margin-top: 30px;
+      justify-content: space-around;
+      @media screen and (max-width: 1024px) {
+        display: block;
       }
       img {
         @media screen and (max-width: 500px) {

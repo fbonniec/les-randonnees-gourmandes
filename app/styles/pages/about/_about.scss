@@ -1,12 +1,259 @@
 .aboutSection {
-  min-height: 80vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 30px;
-  text-align: center;
-  color: rgb(93, 93, 93);
-  h1 {
-    font-size: 30px;
+  // Variables
+  $color-primary: #059669;
+  $color-primary-light: #10b981;
+  $color-stone-50: #fafaf9;
+  $color-stone-100: #f5f5f4;
+  $color-stone-200: #e7e5e4;
+  $color-stone-600: #57534e;
+  $color-stone-700: #44403c;
+  $color-stone-800: #292524;
+  $color-stone-900: #1c1917;
+  $color-white: #ffffff;
+  $color-green-50: #f0fdf4;
+  $color-green-600: #16a34a;
+  $color-green-700: #15803d;
+  $color-green-800: #166534;
+
+  $color-yellow-50: #fffbeb;
+  $color-yellow-600: #d97706;
+  $color-yellow-700: #b45309;
+  $color-yellow-800: #92400e;
+
+  $font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+    "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+
+  $breakpoint-md: 768px;
+  $breakpoint-lg: 1024px;
+
+  $max-width-content: 1024px;
+  $max-width-text: 768px;
+
+  // Base styles
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  // App container
+  .app {
+    min-height: 100vh;
+  }
+
+  // Main content
+  .main {
+    max-width: $max-width-content;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+
+    &__container {
+      max-width: $max-width-text;
+      margin: 0 auto;
+    }
+  }
+
+  // Title section
+  .title-section {
+    text-align: center;
+    margin-bottom: 4rem;
+
+    &__main {
+      font-size: 2.5rem;
+      font-weight: 300;
+      color: $color-stone-900;
+      margin-bottom: 1rem;
+      letter-spacing: 0.025em;
+
+      @media (min-width: $breakpoint-md) {
+        font-size: 3rem;
+      }
+    }
+
+    &__subtitle {
+      font-size: 1.25rem;
+      color: $color-stone-600;
+      font-weight: 300;
+      font-style: italic;
+
+      @media (min-width: $breakpoint-md) {
+        font-size: 1.5rem;
+      }
+    }
+  }
+
+  // Content styles
+  .content {
+    font-size: 1.125rem;
+    line-height: 1.75;
+    color: $color-stone-700;
+  }
+
+  // Introduction section
+  .intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-bottom: 3rem;
+
+    @media (min-width: $breakpoint-md) {
+      flex-direction: row;
+    }
+
+    &__portrait {
+      flex-shrink: 0;
+      margin: auto;
+    }
+
+    &__image {
+      width: 8rem;
+      height: 8rem;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      border: 4px solid $color-white;
+
+      @media (min-width: $breakpoint-md) {
+        width: 10rem;
+        height: 10rem;
+      }
+    }
+
+    &__text {
+      flex: 1;
+    }
+
+    &__paragraph {
+      margin-bottom: 1.5rem;
+      line-height: 1.75;
+
+      &--large {
+        font-size: 1.25rem;
+
+        @media (min-width: $breakpoint-md) {
+          font-size: 1.25rem;
+        }
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    &__name {
+      color: $color-stone-900;
+      font-weight: 600;
+    }
+  }
+
+  // Quote section
+  .quote {
+    background: linear-gradient(to right, $color-yellow-50, $color-stone-50);
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-bottom: 3rem;
+    border-left: 4px solid $color-yellow-600;
+
+    @media (min-width: $breakpoint-md) {
+      padding: 3rem;
+    }
+
+    &__text {
+      font-size: 1.25rem;
+      font-weight: 300;
+      color: $color-stone-800;
+      font-style: italic;
+      line-height: 1.75;
+      text-align: center;
+
+      @media (min-width: $breakpoint-md) {
+        font-size: 1.5rem;
+      }
+    }
+  }
+
+  // Contact section
+  .contact {
+    background-color: $color-white;
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    border: 1px solid $color-stone-200;
+    padding: 2rem;
+    margin-bottom: 3rem;
+
+    &__content {
+      text-align: center;
+    }
+
+    &__title {
+      font-size: 1.125rem;
+      font-weight: 500;
+      color: $color-stone-900;
+      margin-bottom: 1rem;
+    }
+
+    &__email {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      color: $color-yellow-700;
+    }
+
+    &__icon {
+      width: 1.25rem;
+      height: 1.25rem;
+    }
+
+    &__link {
+      font-size: 1.125rem;
+      color: $color-yellow-700;
+      text-decoration: none;
+      transition: color 0.2s ease-in-out;
+
+      @media screen and (max-width: 400px) {
+        font-size: 0.9rem;
+      }
+      &:hover {
+        color: $color-yellow-800;
+      }
+    }
+  }
+
+  // Closing section
+  .closing {
+    text-align: center;
+
+    &__text {
+      font-size: 1.125rem;
+      line-height: 1.75;
+      color: $color-stone-700;
+      max-width: 32rem;
+      margin: 0 auto;
+    }
+  }
+
+  // Footer
+  .footer {
+    background-color: $color-stone-100;
+    margin-top: 5rem;
+
+    &__container {
+      max-width: 1152px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    &__content {
+      text-align: center;
+      color: $color-stone-600;
+    }
+
+    &__text {
+      font-size: 0.875rem;
+    }
   }
 }

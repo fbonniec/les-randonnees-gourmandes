@@ -11,9 +11,8 @@
   margin: 30px auto;
   background-color: rgb(248, 216, 108);
   border: 1px solid rgb(231, 191, 60);
-  // background-color: #f4f4f4;
-  // border: 1px #dfdfdf solid;
-  @media screen and (max-width: 920px) {
+
+  @media screen and (max-width: 1024px) {
     display: none;
   }
 

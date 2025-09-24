@@ -59,9 +59,9 @@ export default function MobileHeader() {
             onClick={() => {
               setIsOpen(!isOpen);
             }}
-            href="/cote-loisirs"
+            href="/adresses-gourmandes"
           >
-            Côté Loisirs
+            Adresses gourmandes
           </Link>
           {/* <Link href="/contact">Contact</Link> */}
         </nav>
