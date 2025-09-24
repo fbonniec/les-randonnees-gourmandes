@@ -81,7 +81,7 @@ export default function page() {
                   temps, à découvrir autrement, à goûter local. Que ce soit une
                   balade entre les oliviers, une halte dans une auberge
                   familiale ou une recette transmise par un chef du cru, tout
-                  ici est pensé pour éveiller les sens et nourrir la curiosit
+                  ici est pensé pour éveiller les sens et nourrir la curiosité.
                 </p>
               </div>
             </div>
