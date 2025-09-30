@@ -2,6 +2,8 @@ import React from "react";
 import villageList from "@/app/components/utils/villageList.json";
 import Image from "next/image";
 import grappeImage from "@/public/images/grappe-de-raisin.jpeg";
+import listVillage1 from "@/public/images/listVillage1.png";
+import listVillage2 from "@/public/images/listVillage2.png";
 import Link from "next/link";
 
 export default function ListVillage() {
@@ -31,7 +33,20 @@ export default function ListVillage() {
         <p>Découverte des vins locaux</p>
       </div>
       <div className="mainImg">
-        <Image src={grappeImage} height={200} width={200} alt="" />
+        <Image
+          className="listVillage1"
+          src={listVillage1}
+          height={250}
+          width={250}
+          alt=""
+        />
+        <Image
+          className="listVillage2"
+          src={listVillage2}
+          height={250}
+          width={250}
+          alt=""
+        />
       </div>
     </section>
   );
