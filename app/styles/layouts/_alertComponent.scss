@@ -1,5 +1,4 @@
 .alertWrapper {
-  position: fixed;
   background-color: #2b80ff9f;
   padding: 10px 20px;
   border: 2px #2b7fff33 solid;
@@ -7,8 +6,7 @@
   color: #10499f;
   z-index: 9999;
   font-size: 22px;
-  right: 0;
-  left: 0;
+
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -22,6 +20,9 @@
     display: flex;
     flex-direction: row;
     align-items: center;
+    max-width: 1440px;
+    margin: auto;
+    gap: 30px;
     p {
       display: flex;
       justify-content: center;

@@ -5,20 +5,30 @@ import aupsImg from "@/public/images/aupsBanner.jpg";
 export default function Banner() {
   return (
     <section className="bannerSection">
+      <h1>A découvrir : AUPS Capitale de la Truffe noire</h1>
+
       <div className="banner">
-        <Image src={aupsImg} width={1000} alt="" />
-        <div className="textWrapper">
-          <h1>Aups</h1>
-          <p className="population">2 200 habitants</p>
-          <p className="officeLink">
-            <span className="bold">Office Tourisme : </span>
+        <Image src={aupsImg} width={850} alt="" />
+      </div>
+      <div className="textWrapper">
+        <p>
+          2 200 habitants - Office de Tourisme Place Frédéric Mistral avec
+          <strong> La maison de la Truffe</strong>
+        </p>
+        <p>
+          <span>Contact :</span>{" "}
+          <a className="phone" href="tel:04 94 67 50 00">
+            04 94 67 50 00
+          </a>
+          <span className="website">
             <a href="www.aups.fr">www.aups.fr</a>
-          </p>
-          <p className="officeLink">
-            <span className="bold">Téléphone : </span>
-            <a href="tel:0494675000">04 94 67 50 00</a>
-          </p>
-        </div>
+          </span>
+        </p>
+        <p>
+          Capital du Verdon à environ 15km du lac de Sainte Croix, Aups est un
+          village typique de Provence. De nombreuses promenades balisées et des
+          excursions autour du lac de St Croix.
+        </p>
       </div>
     </section>
   );

@@ -10,10 +10,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={inter.className}>
-        <Header />
-        {children}
-        <Footer />
         <AlertComponent />
+        <div className="appMaxWidth">
+          <Header />
+          {children}
+          <Footer />
+        </div>
       </body>
     </html>
   );
