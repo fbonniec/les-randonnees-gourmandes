@@ -1,8 +1,8 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import gourmetLogo from "@/public/images/gourmetLogo.png";
-import gourmandLogo from "@/public/images/gourmandLogo.png";
+import logoForkBlue from "@/public/images/logo_fork_blue.png";
+import logoForkRed from "@/public/images/logo_fork_red.png";
 
 export default function Card({ title, imgUrl, rating, siteUrl }) {
   return (
@@ -10,21 +10,24 @@ export default function Card({ title, imgUrl, rating, siteUrl }) {
       <img src={imgUrl} alt="" />
       <div className="infoWrapper">
         <div className="titleContent">
+          <div className="restaurant">Restaurant</div>
           <h3>{title}</h3>
-          <a href={siteUrl}>{siteUrl}</a>
+          <a href={siteUrl} target="_blank" rel="noopener noreferrer">
+            {siteUrl.replace("http://", "").replace("https://", "")}
+          </a>
         </div>
         {rating === 3 ? (
           <div className="ratingContent">
-            <Image src={gourmetLogo} width={60} height={60} alt="" />
+            <Image src={logoForkBlue} width={60} height={60} alt="" />
           </div>
         ) : rating === 1 ? (
           <div className="ratingContent">
-            <Image src={gourmandLogo} width={60} height={60} alt="" />
+            <Image src={logoForkRed} width={60} height={60} alt="" />
           </div>
         ) : null}
       </div>
       <Link className="callToAction" href="/restaurants/le-saint-marc">
-        Decouvrir
+        Découvrir
       </Link>
     </div>
   );

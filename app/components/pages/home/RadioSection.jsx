@@ -16,6 +16,7 @@ export default function RadioSection() {
         jour indiqués, branchez-vous et laissez-vous inspirer par les saveurs,
         les traditions et les secrets de notre belle région.
       </p>
+      <h3>Retrouvez nos émissions radios avec nos partenaires :</h3>
       <Caroussel />
     </section>
   );

@@ -8,8 +8,84 @@
     padding: 80px 20px 20px;
   }
   @media screen and (max-width: 480px) {
-    padding: 50px 10px 10px;
+    padding: 50px 20px 20px;
   }
+
+  .textWrapper {
+    margin-bottom: 40px;
+
+    h1 {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      font-size: 45px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      margin-bottom: 20px;
+      @media screen and (max-width: 768px) {
+        font-size: 38px;
+        margin-bottom: 10px;
+      }
+      @media screen and (max-width: 480px) {
+        font-size: 30px;
+        margin-bottom: 5px;
+      }
+
+      .ratingImg {
+        margin-left: 20px;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+      }
+    }
+    p {
+      font-size: 18px;
+      font-weight: 300;
+      letter-spacing: 2.5px;
+      @media screen and (max-width: 768px) {
+        font-size: 16px;
+      }
+      @media screen and (max-width: 480px) {
+        font-size: 14px;
+      }
+    }
+    .population {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      @media screen and (max-width: 768px) {
+        font-size: 18px;
+      }
+      @media screen and (max-width: 480px) {
+        font-size: 16px;
+      }
+    }
+    .bold {
+      font-weight: 600;
+    }
+    .officeLink {
+      margin-top: 10px;
+      font-weight: 500;
+      @media screen and (max-width: 768px) {
+        padding-right: 60px;
+      }
+      &:nth-child(3) {
+        @media screen and (max-width: 480px) {
+          padding-right: 0px;
+        }
+      }
+      &:nth-child(4) {
+        @media screen and (max-width: 480px) {
+          padding-right: 40px;
+        }
+      }
+
+      a {
+        color: white;
+      }
+    }
+  }
+
   .banner {
     position: relative;
     height: 400px;
@@ -24,124 +100,11 @@
     @media screen and (max-width: 480px) {
       height: 260px;
     }
-    &::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(0, 0, 0, 0.6); // opacité à ajuster
-      z-index: 1;
-    }
 
     .bgImg {
       height: max-content;
       width: 100%;
       object-fit: contain;
-    }
-    .ratingImg {
-      position: absolute;
-      bottom: 50px;
-      right: 50px;
-      z-index: 99;
-      @media screen and (max-width: 1024px) {
-        bottom: 40px;
-        right: 40px;
-        width: 80px;
-        height: 80px;
-      }
-      @media screen and (max-width: 768px) {
-        bottom: 30px;
-        right: 30px;
-        width: 60px;
-        height: 60px;
-      }
-      @media screen and (max-width: 480px) {
-        bottom: 10px;
-        right: 10px;
-        width: 50px;
-        height: 50px;
-      }
-    }
-    .textWrapper {
-      position: absolute;
-      bottom: 40px;
-      color: white;
-      left: 40px;
-      z-index: 99;
-      max-width: 60%;
-      @media screen and (max-width: 768px) {
-        max-width: 100%;
-        left: 20px;
-        bottom: 20px;
-
-        right: 20px;
-      }
-      @media screen and (max-width: 480px) {
-        left: 10px;
-        right: 10px;
-        bottom: 10px;
-      }
-      h1 {
-        font-size: 45px;
-        font-weight: 600;
-        letter-spacing: 2.5px;
-        margin-bottom: 20px;
-        @media screen and (max-width: 768px) {
-          font-size: 38px;
-          margin-bottom: 10px;
-        }
-        @media screen and (max-width: 480px) {
-          font-size: 30px;
-          margin-bottom: 5px;
-        }
-      }
-      p {
-        font-size: 18px;
-        font-weight: 300;
-        letter-spacing: 2.5px;
-        @media screen and (max-width: 768px) {
-          font-size: 16px;
-        }
-        @media screen and (max-width: 480px) {
-          font-size: 14px;
-        }
-      }
-      .population {
-        font-size: 20px;
-        font-weight: 800;
-        margin-bottom: 10px;
-        @media screen and (max-width: 768px) {
-          font-size: 18px;
-        }
-        @media screen and (max-width: 480px) {
-          font-size: 16px;
-        }
-      }
-      .bold {
-        font-weight: 600;
-      }
-      .officeLink {
-        margin-top: 10px;
-        @media screen and (max-width: 768px) {
-          padding-right: 60px;
-        }
-        &:nth-child(3) {
-          @media screen and (max-width: 480px) {
-            padding-right: 0px;
-          }
-        }
-        &:nth-child(4) {
-          @media screen and (max-width: 480px) {
-            padding-right: 40px;
-          }
-        }
-
-        a {
-          color: white;
-        }
-      }
     }
   }
 }
@@ -260,15 +223,9 @@
         }
         h4 {
           margin-bottom: 20px;
-          font-size: 20px;
+          font-size: 18px;
           font-weight: 600;
           letter-spacing: 1px;
-          @media screen and (max-width: 768px) {
-            font-size: 19px;
-          }
-          @media screen and (max-width: 480px) {
-            font-size: 18px;
-          }
         }
         ul {
           display: flex;
@@ -276,36 +233,26 @@
           flex-wrap: wrap;
           column-gap: 4%;
           row-gap: 10px;
+          padding: 0 10px;
+
           @media screen and (max-width: 480px) {
             flex-direction: column;
           }
           li {
             width: 48%;
-            display: flex;
-            justify-content: flex-start;
-            gap: 10px;
-            align-items: center;
+
             @media screen and (max-width: 480px) {
               width: 100%;
             }
-            .iconWrapper {
-              background-color: white;
-              display: flex;
-              justify-content: center;
-              align-items: center;
-              width: 35px;
-              border-radius: 50%;
-              height: 35px;
-              aspect-ratio: 1;
-            }
+
             p {
               font-size: 18px;
               font-weight: 300;
               @media screen and (max-width: 768px) {
-                font-size: 16px;
+                font-size: 18px;
               }
               @media screen and (max-width: 480px) {
-                font-size: 14px;
+                font-size: 16px;
               }
             }
           }
@@ -344,6 +291,22 @@
     }
     @media screen and (max-width: 480px) {
       font-size: 25px;
+      margin-bottom: 40px;
+    }
+  }
+  h3 {
+    font-weight: 500;
+    margin-bottom: 10px;
+  }
+  .suggestionDescription {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 60px;
+
+    @media screen and (max-width: 768px) {
+      margin-bottom: 50px;
+    }
+    @media screen and (max-width: 480px) {
       margin-bottom: 40px;
     }
   }

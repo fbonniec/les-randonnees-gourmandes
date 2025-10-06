@@ -108,8 +108,8 @@
     }
 
     &__image {
-      width: 8rem;
-      height: 8rem;
+      width: 10rem;
+      height: 10rem;
       border-radius: 50%;
       object-fit: cover;
       box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
@@ -257,7 +257,6 @@
     }
   }
 }
-
 
 .unvailablePage {
   min-height: 80vh;

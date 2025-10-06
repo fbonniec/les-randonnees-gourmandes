@@ -15,8 +15,6 @@ import "swiper/css/thumbs";
 import { FreeMode, Navigation, Thumbs } from "swiper/modules";
 
 export default function PhototequeComponent() {
-  console.log(imgArray);
-
   const [thumbsSwiper, setThumbsSwiper] = useState(null);
 
   return (
@@ -44,7 +42,7 @@ export default function PhototequeComponent() {
         modules={[Thumbs]}
         onSwiper={setThumbsSwiper}
         spaceBetween={10}
-        slidesPerView={4}
+        slidesPerView={6}
         watchSlidesProgress
         className="thumbsSwiper"
       >

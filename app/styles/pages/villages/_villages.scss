@@ -1,6 +1,6 @@
 .bannerSection {
   padding: 20px 50px;
-  margin-bottom: 50px;
+
   @media screen and (max-width: 1024px) {
     padding: 20px 30px;
   }
@@ -8,18 +8,25 @@
     padding: 80px 20px 20px;
   }
   @media screen and (max-width: 480px) {
-    padding: 50px 20px 10px;
+    padding: 20px 20px 10px;
   }
+
   h1 {
     font-size: 45px;
     font-weight: 600;
     letter-spacing: 2.5px;
     margin-bottom: 20px;
+    text-align: center;
+
     @media screen and (max-width: 768px) {
       font-size: 40px;
     }
     @media screen and (max-width: 480px) {
       font-size: 32px;
+    }
+
+    .discover {
+      padding-bottom: 14px;
     }
   }
   .banner {
@@ -198,15 +205,26 @@
     }
     .infoWrapper {
       display: flex;
-      flex-direction: row;
-      justify-content: space-between;
+      width: 100%;
+      // flex-direction: row;
+      // justify-content: space-between;
       margin-bottom: 5px;
       margin-top: 20px;
 
       .titleContent {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+
+        .restaurant {
+          font-size: 20px;
+          font-weight: 400;
+        }
+
         h3 {
           margin-bottom: 10px;
-          font-size: 20px;
+          font-size: 24px;
           font-weight: 600;
           height: 40px;
         }
@@ -220,10 +238,16 @@
         display: flex;
         justify-content: center;
         align-items: center;
+        position: relative;
+
         img {
-          width: 60px;
-          height: 60px;
+          position: absolute;
+          width: 50px;
+          height: 50px;
           object-fit: contain;
+
+          right: 25px;
+          top: 15px;
         }
       }
     }
@@ -307,7 +331,6 @@
     flex-wrap: wrap;
 
     .imgWraper {
-      border: 2px solid rgb(101, 165, 66);
       display: flex;
       align-items: center;
       justify-content: center;

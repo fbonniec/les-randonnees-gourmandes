@@ -16,26 +16,26 @@ export default function RecommendedRestaurant() {
       <div className="cardWrapper">
         <Card
           title="Au Saint Marc"
-          imgUrl="/images/au-saint-marc.png"
+          imgUrl="/images/au-saint-marc.webp"
           rating={1}
-          siteUrl="www.lesaintmarc.com"
+          siteUrl="https://www.lesaintmarc.com"
         />
-        <Card
+        {/* <Card
           title="Le Provencal"
           imgUrl="/images/le-provencal.jpg"
           rating={1}
-          siteUrl="www.hotelrestaurant-leprovencal.fr"
+          siteUrl="https://www.hotelrestaurant-leprovencal.fr"
         />
         <Card
           title="Auberge de la tour"
           imgUrl="/images/auberge-de-la-tour.webp"
           rating={1}
-          siteUrl="www.aubergedelatour.org"
-        />
+          siteUrl="https://www.aubergedelatour.org"
+        /> */}
         <Card
           title="Cave à vins : Le Saint Marc"
           imgUrl="/images/saint-marc-caves.jpg"
-          siteUrl="www.lesaintmarc.com"
+          siteUrl="https://www.lesaintmarc.com"
         />
         {/* <Card
           title="Cave à vins : Le Saint Marc"

@@ -7,8 +7,8 @@ export default function page() {
   return (
     <main>
       <Banner />
-      <RecommendedRestaurant />
       <VisitingSection />
+      <RecommendedRestaurant />
     </main>
   );
 }

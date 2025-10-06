@@ -1,8 +1,8 @@
 import React from "react";
 import Image from "next/image";
-import simpleLogo from "@/public/images/simpleLogo.png";
-import gourmandLogo from "@/public/images/gourmandLogo.png";
-import gourmetLogo from "@/public/images/gourmetLogo.png";
+import logoForkGreen from "@/public/images/logo_fork_green.png";
+import logoForkRed from "@/public/images/logo_fork_red.png";
+import logoForkBlue from "@/public/images/logo_fork_blue.png";
 
 import imagePlat1 from "@/public/images/plat/plat-1.jpeg";
 import imagePlat2 from "@/public/images/plat/plat-2.jpeg";
@@ -19,26 +19,26 @@ export default function RatingSection() {
           <div className="bold">Adresses gourmandes</div>
           <div className="bold">Traiteurs</div>
           <div className="bold">Pizzerias</div>
-          <div className="bold">Caves a vins</div>
+          <div className="bold">Caves et vignobles</div>
         </div>
       </h2>
       <div className="flex-row">
         <article className="ratingContent">
           <div className="ratingWrapper">
             <div className="ratingBgImg">
-              <Image src={simpleLogo} height={60} width={60} alt="" />
+              <Image src={logoForkGreen} height={80} width={80} alt="" />
             </div>
             <p className="ratingTitle">Simple et bon</p>
           </div>
           <div className="ratingWrapper">
             <div className="ratingBgImg">
-              <Image src={gourmandLogo} height={60} width={60} alt="" />
+              <Image src={logoForkRed} height={80} width={80} alt="" />
             </div>
             <p className="ratingTitle">Table Gourmande</p>
           </div>
           <div className="ratingWrapper">
             <div className="ratingBgImg">
-              <Image src={gourmetLogo} height={60} width={60} alt="" />
+              <Image src={logoForkBlue} height={80} width={80} alt="" />
             </div>
             <p className="ratingTitle">Fin Gourmet</p>
           </div>
@@ -54,8 +54,8 @@ export default function RatingSection() {
           <Image
             className="logoImg"
             src={mainLogo}
-            height={150}
-            width={150}
+            height={200}
+            width={200}
             alt=""
           />
         </article>
@@ -64,9 +64,9 @@ export default function RatingSection() {
           <p className="colored-section">
             Nos restaurants et Adresses Gourmandes diversifiés feront frétiller
             vos papilles. Chaque établissement présenté ici répond avec fierté à
-            notre charte{" "}
-            <span className="bold">« Qualité, Accueil, Talent »</span>.
+            notre charte.
           </p>
+          <p className="slogan">« Qualité, Accueil, Talent »</p>
           <div className="imgWrapper">
             <Image src={imagePlat1} height={200} width={200} alt="" />
             <Image src={imagePlat2} height={200} width={200} alt="" />

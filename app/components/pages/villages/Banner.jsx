@@ -5,14 +5,20 @@ import aupsImg from "@/public/images/aupsBanner.jpg";
 export default function Banner() {
   return (
     <section className="bannerSection">
-      <h1>A découvrir : AUPS Capitale de la Truffe noire</h1>
+      <h1>
+        <div className="discover">A découvrir :</div>
+        AUPS
+        <br />
+        Capitale de la Truffe noire
+      </h1>
 
       <div className="banner">
         <Image src={aupsImg} width={850} alt="" />
       </div>
       <div className="textWrapper">
         <p>
-          2 200 habitants - Office de Tourisme Place Frédéric Mistral avec
+          <strong>2 200 habitants</strong> - Office de Tourisme Place Frédéric
+          Mistral avec
           <strong> La maison de la Truffe</strong>
         </p>
         <p>
@@ -21,7 +27,13 @@ export default function Banner() {
             04 94 67 50 00
           </a>
           <span className="website">
-            <a href="www.aups.fr">www.aups.fr</a>
+            <a
+              href="https://www.aups.fr"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              www.aups.fr
+            </a>
           </span>
         </p>
         <p>

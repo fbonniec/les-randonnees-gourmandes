@@ -13,6 +13,13 @@ export default function Suggestions() {
   return (
     <section className="suggestionSection">
       <h2>Quelques Suggestions</h2>
+      <h3>BIENVENUE AU SAINT-MARC LE BOUCHON PROVENÇAL ALEXANDRE DIMITCH</h3>
+      <p className="suggestionDescription">
+        Amoureux de son métier, passionné de nature et exigeant sur la qualité
+        des produits, le chef saura ravir votre palais par sa cuisine revisitée
+        "faite maison". Aux gourmets, il proposera des suggestions à la truffe
+        blanche en été et à la truffe noire en hiver.
+      </p>
       <div className="suggestionWrapper">
         <div className="suggestionContentWrapper">
           <SuggestionCard

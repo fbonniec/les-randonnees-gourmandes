@@ -19,7 +19,7 @@ export default function WinesSection() {
           donne naissance à des crus généreux, raffinés et chargés d’émotion.
         </p>
         <p>
-          " Découvrez notre selection. de vignerons passionnés, prêt a vous
+          " Découvrez notre sélection. de vignerons passionnés, prêt a vous
           accueillir et a vous faire vivre une experience innoubliable autour de
           leurs meilleurs vins. "
         </p>

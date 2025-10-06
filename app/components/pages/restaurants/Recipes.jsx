@@ -2,7 +2,6 @@ import React from "react";
 import Image from "next/image";
 import truffesImg from "@/public/images/truffes.jpg";
 import restaurateurPicture from "@/public/images/photo_restaurateur.png";
-import { Egg, BottleWine, LeafyGreen, Drumstick } from "lucide-react";
 
 export default function Recipes() {
   return (
@@ -38,45 +37,24 @@ export default function Recipes() {
             <h4>Ingrédients 4 pers. : </h4>
             <ul>
               <li>
-                <div className="iconWrapper">
-                  <LeafyGreen size={25} />
-                </div>
                 <p>800g d’oignon</p>
               </li>
               <li>
-                <div className="iconWrapper">
-                  <Egg size={25} />
-                </div>
                 <p>4 œufs</p>
               </li>
               <li>
-                <div className="iconWrapper">
-                  <LeafyGreen size={25} />
-                </div>
                 <p>60g de truffe blanche</p>
               </li>
               <li>
-                <div className="iconWrapper">
-                  <BottleWine size={25} />
-                </div>
                 <p>Huile d’olive - Huile de truffe</p>
               </li>
               <li>
-                <div className="iconWrapper">
-                  <BottleWine size={25} />
-                </div>
                 <p>25cl de vin blanc</p>
               </li>
               <li>
-                <div className="iconWrapper">
-                  <Drumstick size={25} />
-                </div>
                 <p>25cl de bouillon de poule</p>
               </li>
               <li>
-                <div className="iconWrapper">
-                  <LeafyGreen size={25} />
-                </div>
                 <p>Salade mesclun</p>
               </li>
             </ul>

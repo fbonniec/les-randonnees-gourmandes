@@ -9,14 +9,11 @@ import Link from "next/link";
 export default function ListVillage() {
   return (
     <section className="listVillage">
-      <h2>
-        "Découvrez ci-dessous les étapes savoureuses de notre parcours : Les
-        numéros correspondent à ceux indiqués sur la carte interactive."
-      </h2>
+      <h2>Découvrez ci-dessous les étapes savoureuses de notre parcours :</h2>
       <ul>
         {villageList.map((village, index) => (
           <li key={index}>
-            <div className="number">{index + 1}</div>
+            <div className="number">{index + 1}.</div>
             {village.isClicable ? (
               <Link href="/villages/83007">{village.name}</Link>
             ) : (
@@ -29,8 +26,8 @@ export default function ListVillage() {
         ))}
       </ul>
       <div className="legendWrapper">
-        <Image src={grappeImage} height={25} width={25} alt="" />
-        <p>Découverte des vins locaux</p>
+        <p className="legendWrapper__first">A la découverte</p>
+        <p className="legendWrapper__second">des vins du terroir</p>
       </div>
       <div className="mainImg">
         <Image
